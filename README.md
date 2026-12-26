@@ -4,6 +4,14 @@ Abrir no navegador: [mborille.github.io/analisador-sorriso-movimento/analisador-
 
 Analisa um vídeo curto (ou duas fotos) do paciente e mede, no navegador, a abertura interlabial, a largura da boca, o índice do sorriso, a exposição dos dentes, o corredor bucal, a gengiva visível no centro e o arco do sorriso. O app encontra os lábios quadro a quadro, sugere o quadro de repouso e o de sorriso máximo, e deixa marcar quadros de fala (som E, som F/V).
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/analisador-sorriso-movimento/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636825](https://doi.org/10.5281/zenodo.25636825)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34715979](https://doi.org/10.6084/m9.figshare.34715979)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Arquivos
 
 - `analisador-sorriso-movimento.html`: app de um arquivo só. Abra no navegador (computador ou celular). O vídeo e as fotos não saem do aparelho.
