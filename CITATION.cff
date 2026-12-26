@@ -7,6 +7,7 @@ date-released: 2026-10-20
 doi: 10.6084/m9.figshare.34715979
 license: MIT
 repository-code: "https://github.com/mborille/analisador-sorriso-movimento"
+url: "https://www.lentedecontatodental.poa.br/analisador-sorriso-movimento/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -19,3 +20,18 @@ keywords:
   - MediaPipe
   - open source software
 abstract: "Mede, no navegador e a partir de vídeo curto ou fotos, abertura interlabial, largura do sorriso, exposição dos dentes, corredor bucal, gengiva visível e arco do sorriso, usando a distância interpupilar como escala. Aplicativo HTML independente; nada é enviado a servidor. Ferramenta de estudo, não validada clinicamente."
+references:
+  - type: article
+    status: preprint
+    title: "A browser-based prototype for dynamic smile description from video and facial landmarks"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636825
+    url: "https://doi.org/10.5281/zenodo.25636825"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
