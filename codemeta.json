@@ -1,0 +1,52 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Analisador do Sorriso em Movimento: medidas do sorriso a partir de vídeo ou fotos, no navegador",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34715979",
+  "description": "Mede, no navegador e a partir de vídeo curto ou fotos, abertura interlabial, largura do sorriso, exposição dos dentes, corredor bucal, gengiva visível e arco do sorriso, usando a distância interpupilar como escala. Aplicativo HTML independente; nada é enviado a servidor. Ferramenta de estudo, não validada clinicamente.",
+  "codeRepository": "https://github.com/mborille/analisador-sorriso-movimento",
+  "url": "https://www.lentedecontatodental.poa.br/analisador-sorriso-movimento/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-20",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "odontologia",
+    "análise do sorriso",
+    "estética dental",
+    "vídeo",
+    "MediaPipe",
+    "open source software"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636825",
+    "identifier": "https://doi.org/10.5281/zenodo.25636825",
+    "name": "A browser-based prototype for dynamic smile description from video and facial landmarks",
+    "url": "https://doi.org/10.5281/zenodo.25636825",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/analisador-sorriso-movimento/"
+  ]
+}
